@@ -1,6 +1,6 @@
 module dev.kaesebrot.eu/http-client
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/quic-go/quic-go v0.66.0
