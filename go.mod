@@ -3,7 +3,7 @@ module dev.kaesebrot.eu/http-client
 go 1.27.4
 
 require (
-	github.com/quic-go/quic-go v0.66.0
+	github.com/quic-go/quic-go v0.67.0
 	golang.org/x/net v0.65.0
 )
 
